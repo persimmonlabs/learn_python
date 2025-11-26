@@ -1,0 +1,182 @@
+[
+  {
+    "player1": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "player2": {"name": "Carlos Alcaraz", "country": "ESP", "ranking": 2},
+    "score": "6-4 6-7(5) 6-4 6-3",
+    "tournament": "Wimbledon",
+    "surface": "Grass",
+    "round": "Final",
+    "date": "2024-07-14"
+  },
+  {
+    "player1": {"name": "Carlos Alcaraz", "country": "ESP", "ranking": 2},
+    "player2": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "score": "6-2 6-2 7-6(4)",
+    "tournament": "Wimbledon",
+    "surface": "Grass",
+    "round": "Final",
+    "date": "2023-07-16"
+  },
+  {
+    "player1": {"name": "Jannik Sinner", "country": "ITA", "ranking": 3},
+    "player2": {"name": "Daniil Medvedev", "country": "RUS", "ranking": 4},
+    "score": "3-6 3-6 6-4 6-4 6-3",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2024-01-28"
+  },
+  {
+    "player1": {"name": "Rafael Nadal", "country": "ESP", "ranking": 5},
+    "player2": {"name": "Casper Ruud", "country": "NOR", "ranking": 6},
+    "score": "6-3 6-3 6-0",
+    "tournament": "French Open",
+    "surface": "Clay",
+    "round": "Final",
+    "date": "2022-06-05"
+  },
+  {
+    "player1": {"name": "Rafael Nadal", "country": "ESP", "ranking": 5},
+    "player2": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "score": "6-2 4-6 6-2 7-6(4)",
+    "tournament": "French Open",
+    "surface": "Clay",
+    "round": "Quarterfinal",
+    "date": "2022-05-31"
+  },
+  {
+    "player1": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "player2": {"name": "Rafael Nadal", "country": "ESP", "ranking": 5},
+    "score": "6-4 6-3 6-4",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2019-01-27"
+  },
+  {
+    "player1": {"name": "Roger Federer", "country": "SUI", "ranking": 8},
+    "player2": {"name": "Rafael Nadal", "country": "ESP", "ranking": 5},
+    "score": "7-6(1) 6-1 6-4",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2017-01-29"
+  },
+  {
+    "player1": {"name": "Roger Federer", "country": "SUI", "ranking": 8},
+    "player2": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "score": "6-7(5) 6-4 7-6(4) 5-7 4-6",
+    "tournament": "Wimbledon",
+    "surface": "Grass",
+    "round": "Final",
+    "date": "2019-07-14"
+  },
+  {
+    "player1": {"name": "Carlos Alcaraz", "country": "ESP", "ranking": 2},
+    "player2": {"name": "Jannik Sinner", "country": "ITA", "ranking": 3},
+    "score": "6-4 6-3",
+    "tournament": "Indian Wells",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2024-03-17"
+  },
+  {
+    "player1": {"name": "Iga Swiatek", "country": "POL", "ranking": 1},
+    "player2": {"name": "Coco Gauff", "country": "USA", "ranking": 2},
+    "score": "6-2 6-1",
+    "tournament": "French Open",
+    "surface": "Clay",
+    "round": "Final",
+    "date": "2024-06-08"
+  },
+  {
+    "player1": {"name": "Coco Gauff", "country": "USA", "ranking": 2},
+    "player2": {"name": "Aryna Sabalenka", "country": "BLR", "ranking": 3},
+    "score": "2-6 6-3 6-2",
+    "tournament": "US Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2023-09-09"
+  },
+  {
+    "player1": {"name": "Aryna Sabalenka", "country": "BLR", "ranking": 3},
+    "player2": {"name": "Qinwen Zheng", "country": "CHN", "ranking": 7},
+    "score": "6-3 6-2",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2024-01-27"
+  },
+  {
+    "player1": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "player2": {"name": "Stefanos Tsitsipas", "country": "GRE", "ranking": 5},
+    "score": "6-3 7-6(4) 7-6(5)",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2023-01-29"
+  },
+  {
+    "player1": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "player2": {"name": "Casper Ruud", "country": "NOR", "ranking": 6},
+    "score": "7-6(1) 6-3 7-5",
+    "tournament": "French Open",
+    "surface": "Clay",
+    "round": "Final",
+    "date": "2023-06-11"
+  },
+  {
+    "player1": {"name": "Jannik Sinner", "country": "ITA", "ranking": 3},
+    "player2": {"name": "Taylor Fritz", "country": "USA", "ranking": 7},
+    "score": "6-3 6-4 7-5",
+    "tournament": "US Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2024-09-08"
+  },
+  {
+    "player1": {"name": "Carlos Alcaraz", "country": "ESP", "ranking": 2},
+    "player2": {"name": "Alexander Zverev", "country": "GER", "ranking": 4},
+    "score": "6-3 2-6 5-7 6-1 6-2",
+    "tournament": "French Open",
+    "surface": "Clay",
+    "round": "Final",
+    "date": "2024-06-09"
+  },
+  {
+    "player1": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "player2": {"name": "Nick Kyrgios", "country": "AUS", "ranking": 45},
+    "score": "4-6 6-3 6-4 7-6(3)",
+    "tournament": "Wimbledon",
+    "surface": "Grass",
+    "round": "Final",
+    "date": "2022-07-10"
+  },
+  {
+    "player1": {"name": "Rafael Nadal", "country": "ESP", "ranking": 5},
+    "player2": {"name": "Daniil Medvedev", "country": "RUS", "ranking": 4},
+    "score": "2-6 6-7(5) 6-4 6-4 7-5",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Final",
+    "date": "2022-01-30"
+  },
+  {
+    "player1": {"name": "Novak Djokovic", "country": "SRB", "ranking": 1},
+    "player2": {"name": "Roger Federer", "country": "SUI", "ranking": 8},
+    "score": "6-4 6-3 6-4",
+    "tournament": "Australian Open",
+    "surface": "Hard",
+    "round": "Semifinal",
+    "date": "2020-01-30"
+  },
+  {
+    "player1": {"name": "Rafael Nadal", "country": "ESP", "ranking": 5},
+    "player2": {"name": "Roger Federer", "country": "SUI", "ranking": 8},
+    "score": "6-3 6-4 6-2",
+    "tournament": "French Open",
+    "surface": "Clay",
+    "round": "Final",
+    "date": "2019-06-09"
+  }
+]
